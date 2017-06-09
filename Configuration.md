@@ -1,8 +1,8 @@
-Create a file named pollytts.cfg in the services directory
-
-
+1.) Create a file named pollytts.cfg in the services directory
+ 
+2.) Enter the 
 ######################## Polly  Text-to-Speech Engine ########################
-#configuration data from Amazon Polly Service when registering
+#configuration data from Amazon Polly Service when registering sample data below
 
 accessKey=BKIAJIBOBQWL35PUIQLZ
 
