@@ -1,7 +1,7 @@
-1.) Create a file named pollytts.cfg in the services directory
- 
-2.) Enter the 
-######################## Polly  Text-to-Speech Engine ########################
+1.) Create a file named pollytts.cfg in the services directory 
+and enter the Amazon Polly User Credentials established earlier.
+
+######################## pollytts.cfg ########################
 #configuration data from Amazon Polly Service when registering sample data below
 
 accessKey=BKIAJIBOBQWL35PUIQLZ
@@ -9,3 +9,12 @@ accessKey=BKIAJIBOBQWL35PUIQLZ
 secretKey=1zv5TS96WiJa/zBobbyeVPdeKrNkui7GwkYD8x
 
 serviceRegion=us-east-1
+
+######################## end of file ######################## 
+
+2.) Use the Openhab Paper UI to finish the configuration.  
+
+Select Configuration --> system and scroll down to Voice.
+
+Under Default text-to-speech --> select PollyTTS Text-to-Speech Engine
+Under Default voice --> select your prefered voice
