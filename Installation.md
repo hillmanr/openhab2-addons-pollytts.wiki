@@ -1,4 +1,4 @@
-1.) Download the PollyTTS voice service from [>> SNAPSHOT DOWNLOAD <<](https://www.dropbox.com/pri/get/Public/org.openhab.voice.pollytts-2.1.0-SNAPSHOT.jar?_subject_uid=12648620&w=AAC-uEzpBMylLVyQjaEE4y7eHuhFb2sYOL6SjNhOcTGKLA)
+1.) Download the PollyTTS voice service from [>> SNAPSHOT DOWNLOAD <<](https://www.dropbox.com/s/vd44vexwyzdizbp/org.openhab.voice.pollytts-2.1.0-SNAPSHOT.jar?dl=0)
 
 2.) Place the service binding in the addons directory. If you installed via apt it is: /usr/share/openhab2/addons/
 
