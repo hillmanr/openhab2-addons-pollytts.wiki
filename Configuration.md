@@ -23,6 +23,7 @@ us-west-2 --> US West (Oregon)
 eu-west-1 --> EU (Ireland) 	
 
 
+
 2.) Use the Openhab Paper UI to finish the configuration.  
 
 Select Configuration --> system and scroll down to Voice.
