@@ -12,6 +12,17 @@ serviceRegion=us-east-1
 
 ######################## end of file ######################## 
 
+Where serviceRegion is one of the following: 
+
+us-east-2 --> US East (Ohio) 	
+	
+us-east-1 --> US East (N. Virginia) 	
+	
+us-west-2 --> US West (Oregon) 
+	 	
+eu-west-1 --> EU (Ireland) 	
+
+
 2.) Use the Openhab Paper UI to finish the configuration.  
 
 Select Configuration --> system and scroll down to Voice.
