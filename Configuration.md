@@ -4,9 +4,9 @@ and enter the Amazon Polly User Credentials established earlier.  You can also e
 ######################## pollytts.cfg ########################
 #configuration data from Amazon Polly Service when registering sample data below
 
-accessKey=BKIAJIBOBQWL35PUIQLZ
+accessKey=BKIA-example-data-PUIQLZ
 
-secretKey=1zv5TS96WiJa/zBobbyeVPdeKrNkui7GwkYD8x
+secretKey=1zv5TS-example-data-Nkui7GwkYD8x
 
 serviceRegion=us-east-1
 
