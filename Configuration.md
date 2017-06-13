@@ -1,5 +1,5 @@
 1.) Create a file named pollytts.cfg in the services directory 
-and enter the Amazon Polly User Credentials established earlier.
+and enter the Amazon Polly User Credentials established earlier.  You can also enter the configuration values using the paper ui. Select configuration -> services -> voice tab and select "PollyTTS"
 
 ######################## pollytts.cfg ########################
 #configuration data from Amazon Polly Service when registering sample data below
