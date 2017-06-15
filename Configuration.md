@@ -17,9 +17,9 @@ audioFormat - Optional User specified audio format. (not enabled, only works und
 
 ### # configuration data example parameters
 ### ######################## pollytts.cfg ########################
-accessKey=BKIAJIBOBQWL35PUIQLZ
+accessKey=BKIA-example-35PUIQLZ
 
-secretKey=1zv5TS96WiJa/zBobbyeVPdeKrNkui7GwkYD8x
+secretKey=1zv5TS96-example-eVPdeKrNkui7GwkYD8x
 
 serviceRegion=us-east-1
 
