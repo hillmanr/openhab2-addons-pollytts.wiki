@@ -1,28 +1,35 @@
+# Configuration
+
 1.) Create a file named pollytts.cfg in the services directory 
 and enter the Amazon Polly User Credentials established earlier.  You can also enter the configuration values using the paper ui. Select configuration -> services -> voice tab and select "PollyTTS"
 
-######################## pollytts.cfg ########################
-#configuration data from Amazon Polly Service when registering sample data below
+### # Configuration values:
 
-accessKey=BKIA-example-data-PUIQLZ
+accessKey - required credential provided by Amazon
 
-secretKey=1zv5TS-example-data-Nkui7GwkYD8x
+secretKey - required credential provided by Amazon
+
+serviceRegion - Required value select region closest for best response. ServiceRegion is one of the following: ["us-east-2" in US East (Ohio)], ["us-east-1" in US East (N. Virginia)], ["us-west-2" in US West (Oregon)], ["eu-west-1" in EU (Ireland)]
+
+cacheExpiration - Cache expiration life in days (Optional value). As Cache files are used their timestamps are updated, files that are never used will be purged if their timestamp exceeds the specified age. If not specified, default value of 0 set to disable functionality.  Example, 365 not used in a year.
+
+audioFormat - Optional User specified audio format. (not enabled, only works under openhab 2.1 ) The user can override the system default audio format with their prefered option. "mp3" and "ogg" are the only audio formats that are supported. Once specified use "sys" to revert to system default since openhab caches cfg values.
+
+### # configuration data example parameters
+### ######################## pollytts.cfg ########################
+accessKey=BKIAJIBOBQWL35PUIQLZ
+
+secretKey=1zv5TS96WiJa/zBobbyeVPdeKrNkui7GwkYD8x
 
 serviceRegion=us-east-1
 
+audioFormat=mp3
+
+cacheExpiration=40
+
 ######################## end of file ######################## 
 
-Where serviceRegion is one of the following: 
-
-us-east-2 --> US East (Ohio) 	
-	
-us-east-1 --> US East (N. Virginia) 	
-	
-us-west-2 --> US West (Oregon) 
-	 	
-eu-west-1 --> EU (Ireland) 	
-
-
+### # Final configuration step
 
 2.) Use the Openhab Paper UI to finish the configuration.  
 
