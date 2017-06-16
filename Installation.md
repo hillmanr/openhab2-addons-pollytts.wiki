@@ -1,5 +1,5 @@
 1.) Download the PollyTTS voice service. There are two choices. The first
-works on Openhab 2.0 or 2.1 Snapshot [>> DOWNLOAD <<](https://www.dropbox.com/s/3twy8q2wghmb9dc/org.openhab.voice.pollytts-2.1.0-SNAPSHOT.jar?dl=0). The second supports audio formats mp3 and ogg (only works on Openhab 2.1 snapshot)[>> SNAPSHOT 2.1 Only<<](https://www.dropbox.com/s/k5knjsgfkmy5ltc/org.openhab.voice.pollytts-2.1-only-SNAPSHOT.jar?dl=0).
+works on Openhab 2.0 or 2.1 Snapshot [>> DOWNLOAD <<](https://www.dropbox.com/s/3twy8q2wghmb9dc/org.openhab.voice.pollytts-2.1.0-SNAPSHOT-20170615.jar?dl=0). The second supports audio formats mp3 and ogg (only works on Openhab 2.1 snapshot)[>> SNAPSHOT 2.1 Only<<](https://www.dropbox.com/s/k5knjsgfkmy5ltc/org.openhab.voice.pollytts-2.1-only-SNAPSHOT.jar?dl=0).
 
 
 2.) Place the service binding in the addons directory. If you installed via apt it is: /usr/share/openhab2/addons/.
