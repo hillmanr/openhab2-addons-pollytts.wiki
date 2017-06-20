@@ -15,18 +15,13 @@ cacheExpiration - Cache expiration life in days (Optional value). As Cache files
 
 audioFormat - Optional User specified audio format. (not enabled, only works under openhab 2.1 ) The user can override the system default audio format with their prefered option. "mp3" and "ogg" are the only audio formats that are supported. Once specified use "sys" to revert to system default since openhab caches cfg values.
 
-### # configuration data example parameters
-### ######################## pollytts.cfg ########################
-accessKey=BKIA-example-35PUIQLZ
-
-secretKey=1zv5TS96-example-eVPdeKrNkui7GwkYD8x
-
-serviceRegion=us-east-1
-
-audioFormat=mp3
-
-cacheExpiration=40
-
+### # configuration data example 
+### ################## pollytts.cfg  
+accessKey=BKIA-example-35PUIQLZ  
+secretKey=1zv5TS96-example-eVPdeKrNkui7GwkYD8x  
+serviceRegion=us-east-1  
+audioFormat=mp3  
+cacheExpiration=40  
 ######################## end of file ######################## 
 
 ### # Final configuration step
