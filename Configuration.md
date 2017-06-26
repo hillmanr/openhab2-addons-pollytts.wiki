@@ -13,7 +13,7 @@ serviceRegion - Required value select region closest for best response. ServiceR
 
 cacheExpiration - Cache expiration life in days (Optional value). As Cache files are used their timestamps are updated, files that are never used will be purged if their timestamp exceeds the specified age. If not specified, default value of 0 set to disable functionality.  Example, 365 not used in a year.
 
-audioFormat - (only works under openhab 2.1 ) Optional User specified audio format. (not enabled, only works under openhab 2.1 ) The user can override the system default audio format with their prefered option. "mp3" and "ogg" are the only audio formats that are supported. Once specified use "sys" to revert to system default since openhab caches cfg values.
+audioFormat - (only works under openhab 2.1 ) Optional User specified audio format. (not enabled, only works under openhab 2.1 ) The user can override the system default audio format with their prefered option. "mp3" and "ogg" are the only audio formats that are supported. Once specified use "disabled" to revert to system default since openhab caches cfg values.
 
 ### # configuration data example 
 ### ################## pollytts.cfg  
