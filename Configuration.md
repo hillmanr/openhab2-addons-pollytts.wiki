@@ -21,7 +21,7 @@ accessKey=BKIA-example-35PUIQLZ
 secretKey=1zv5TS96-example-eVPdeKrNkui7GwkYD8x  
 serviceRegion=us-east-1  
 cacheExpiration=40  
-audioFormat=mp3  
+audioFormat=disable  
 ######################## end of file ######################## 
 
 ### # Final configuration step
