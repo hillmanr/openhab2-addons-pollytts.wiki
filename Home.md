@@ -1,6 +1,6 @@
 PollyTTS Text-to-Speech
 
-PollyTTS is a TTS voice service for Openhab 2.x utilizing a Internet based TTS service provided by amazon called Polly.  There are five servers set in various geographic locations.   It requires a set of API keys provided by Amazon to get access to the service.  Provides multiple languages and multiple voices for each language. 
+PollyTTS is a TTS voice service for Openhab 2.x utilizing a Internet based TTS service provided by amazon called Polly.  Will generate speech from both plain text input and Speech Synthesis Markup Language.  There are five servers set in various geographic locations.   It requires a set of API keys provided by Amazon to get access to the service.  Provides multiple languages and multiple voices for each language. 
 
 For more information, see https://aws.amazon.com/polly/
 
