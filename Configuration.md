@@ -13,7 +13,7 @@ serviceRegion - Required value select region closest for best response. ServiceR
 
 cacheExpiration - Cache expiration life in days (Optional value). As Cache files are used their timestamps are updated, files that are never used will be purged if their timestamp exceeds the specified age. If not specified, default value of 0 set to disable functionality.  Example, 365 not used in a year.
 
-audioFormat - Optional User specified audio format. The user can override the system default audio format with their preferred option. "mp3" and "ogg" are the only audio formats that are supported. Once specified use "default" to revert to system default since openhab caches cfg values.  
+audioFormat - User specified audio format. Use "default" to select the default audio format. The user can override the openhab default audio format if they prefer a specific output for their audio device. Choices of "default", "mp3" or "ogg" are the only audio entries that are supported.  
 
 NOTE: audioFormat=default  (modified from "disabled" to "default" for 2.2)  
 Make sure you change value when updating from 2.1 to 2.2 snapshot.
